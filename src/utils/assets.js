@@ -45,45 +45,16 @@ export async function loadImageWithFallback(primaryUrl, fallbackUrl) {
   return exists ? primaryUrl : fallbackUrl
 }
 
-/**
- * Предустановленные пути к изображениям предметов GTA RP
- */
 export const ITEM_IMAGES = {
   // Оружие
-  pistol: 'pistol.png',
+  pistol: 'glock.png',
   knife: 'knife.png',
-  bat: 'bat.png',
-  rifle: 'rifle.png',
-  
-  // Наркотики
-  weed: 'weed.png',
-  cocaine: 'cocaine.png',
-  pills: 'pills.png',
-  medkit: 'medkit.png',
-  
-  // Деньги и ценности
-  cash: 'cash.png',
-  gold: 'gold.png',
-  diamond: 'diamond.png',
-  watch: 'watch.png',
+  rifle: 'm4.png',
   
   // Инструменты
-  lockpick: 'lockpick.png',
   phone: 'phone.png',
   laptop: 'laptop.png',
-  car_keys: 'car-keys.png',
-  
-  // Еда и напитки
-  burger: 'burger.png',
-  beer: 'beer.png',
-  energy_drink: 'energy-drink.png',
-  cigarettes: 'cigarettes.png',
-  
-  // Одежда
-  mask: 'mask.png',
-  vest: 'vest.png',
-  sunglasses: 'sunglasses.png',
-  cap: 'cap.png'
+  car_keys: 'key.png'
 }
 
 /**
